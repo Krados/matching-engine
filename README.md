@@ -1,6 +1,6 @@
 # Matching Engine
 
-一個使用 Go 實作的股票撮合引擎（order matching engine），支援雙邊訂單簿、限價/市價單，以及常見委託策略（ROD、IOC、FOK）。
+一個使用 Go 實作的[股票撮合引擎](https://medium.com/@lll85216070/%E5%8F%88%E5%8F%8C%E5%8F%92%E7%88%86%E5%80%89%E5%95%A6-%E4%BD%BF%E7%94%A8-go-%E5%AF%A6%E4%BD%9C%E4%B8%80%E5%80%8B%E6%90%93%E5%90%88%E5%BC%95%E6%93%8E-ca277ca9354d)（order matching engine），支援雙邊訂單簿、限價/市價單，以及常見委託策略（ROD、IOC、FOK）。
 
 ## 專案特色
 
